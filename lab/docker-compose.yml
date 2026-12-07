@@ -1,0 +1,6 @@
+services:
+  juiceshop:
+    image: bkimminich/juice-shop
+    container_name: lab-juiceshop
+    ports:
+      - "127.0.0.1:8082:3000"
